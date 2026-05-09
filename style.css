@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+.card{
+    height: 300px;
+    width: 500px;
+    background-color:white;
+    display: flex;
+    position: relative;
+    
+}
+.box1{
+    background-color: yellow;
+    height:270px;
+    width:292.5px;
+    margin-top: 15px;
+}
+.box2{
+    height: 270px;
+    width: 192.5px;
+    background-color:lightyellow;
+    margin-top: 15px;
+
+}
+.gen1{
+    font-size: 8px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-left: 40px;
+    margin-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-size: 60px;
+    margin-left: 40px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+img{
+    width: 60px;
+    height: 40px;
+    margin-top: 7px;
+    margin-left: 3px;
+}
+p{
+    font-family: 'poppin', sans-serif;
+    font-size: 9px;
+    font-weight: 400;
+    line-height: 1;
+    width: 80%;
+    color: #3d3d3d;
+    margin-left: 40px ;
+}
+.pikachu{
+    position: absolute;
+    height: 220px;
+    width: 150px;
+    right: 40px;
+    top: 59px;
+    z-index: 10;
+    margin-right: 75px;
+   
+}
